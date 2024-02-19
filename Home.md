@@ -1,1 +1,1 @@
-Welcome to the twotonegenerator wiki!
+The two tone generator is used to measure intermodulation distortion.
